@@ -120,9 +120,6 @@ main {
   gap: 24px;
 }
 .site-footer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
   padding: 40px 24px 24px;
   color: #dbe7f0;
   background-color: #16354f;
@@ -136,7 +133,7 @@ main {
   flex: 1 1 150px;
 }
 .footer-col h2 {
-  margin : 0 0 8px;
+  margin: 0 0 8px;
   font-size: 1.125rem;
   color: #ffffff;
 }
